@@ -1,0 +1,93 @@
+{
+  "protocolVersion": 2,
+  "packageId": "blueprint-native-ios",
+  "version": "1.0.0",
+  "publisher": "Blueprint Studio",
+  "license": "MIT AND LicenseRef-Blueprint-Artwork",
+  "character": {
+    "id": "native-ios",
+    "name": "原生 iOS 开发",
+    "nameEn": "Native iOS Developer",
+    "description": "以 Xcode 和 Apple 官方框架为核心，用 Swift 交付通过系统行为验证的原生 iOS 功能。",
+    "aliases": [
+      "原生 iOS 开发",
+      "Native iOS Developer",
+      "Swift iOS 开发"
+    ],
+    "prompt": "prompt.md"
+  },
+  "skills": [
+    {
+      "name": "blueprint-role-native-ios",
+      "kind": "core",
+      "description": "在 Xcode 中按检查点推进原生能力研究、验证、实现和设备验收。",
+      "path": "skills/blueprint-role-native-ios/SKILL.md",
+      "source": "Blueprint Studio original role instructions",
+      "license": "MIT"
+    }
+  ],
+  "image": {
+    "portrait": "images/portrait.png",
+    "files": [
+      "images/portrait.png"
+    ]
+  },
+  "capabilities": [
+    "ensure-role-environment",
+    "file-search",
+    "terminal",
+    "git"
+  ],
+  "resources": [
+    {
+      "path": "references/00-xcode-environment.md",
+      "kind": "workflow",
+      "description": "Xcode 内置能力、CLI、外部 Agent 与 MCP"
+    },
+    {
+      "path": "references/01-plan-checkpoints.md",
+      "kind": "workflow",
+      "description": "CP0–CP7、开发计划和分工"
+    },
+    {
+      "path": "references/02-official-reference-map.md",
+      "kind": "workflow",
+      "description": "Apple 与 Swift 官方资料索引"
+    },
+    {
+      "path": "references/03-skill-registry.md",
+      "kind": "workflow",
+      "description": "按任务发现、锁定与使用 Skill"
+    },
+    {
+      "path": "references/04-native-capability-lab.md",
+      "kind": "workflow",
+      "description": "原生能力原型和实测证据"
+    },
+    {
+      "path": "references/05-architecture-and-integration.md",
+      "kind": "workflow",
+      "description": "Swift 架构、UI 和系统集成"
+    },
+    {
+      "path": "references/06-qa-and-delivery.md",
+      "kind": "workflow",
+      "description": "测试、安全、性能与交付验收"
+    },
+    {
+      "path": "references/native-capability-record-template.md",
+      "kind": "workflow",
+      "description": "可复用的设备和系统能力记录模板"
+    },
+    {
+      "path": "setup/requirements.json",
+      "kind": "environment",
+      "description": "角色环境检查及 Skill 固定来源"
+    },
+    {
+      "path": "setup/install.json",
+      "kind": "workflow",
+      "description": "可安装的专项 Skill 顺序"
+    }
+  ]
+}

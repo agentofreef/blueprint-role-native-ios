@@ -1,0 +1,15 @@
+{
+  "steps": [
+    "skill:brainstorming",
+    "skill:writing-plans",
+    "skill:test-driven-development",
+    "skill:requesting-code-review",
+    "skill:verification-before-completion",
+    "skill:swiftui-pro",
+    "skill:swift-concurrency-pro",
+    "skill:swiftdata-pro",
+    "skill:swift-testing-pro",
+    "skill:swift-security-expert",
+    "skill:ios-code-audit"
+  ]
+}

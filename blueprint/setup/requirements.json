@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "skillRequirements": [
+    {
+      "name": "brainstorming",
+      "required": false,
+      "missingPrompt": "需求阶段按 CP1 梳理目标、约束、验收与未决事项。",
+      "source": {
+        "kind": "github",
+        "repository": "obra/superpowers",
+        "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "path": "skills/brainstorming/SKILL.md",
+        "sha256": "2c9ca71f94886f9ca9f4aef055f7cafb3e1a9bdf3aeebf8f4cb547c69405d207",
+        "group": "Superpowers"
+      }
+    },
+    {
+      "name": "writing-plans",
+      "required": false,
+      "missingPrompt": "在开发计划中记录依赖、受影响模块与每个任务的复现验证。",
+      "source": {
+        "kind": "github",
+        "repository": "obra/superpowers",
+        "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "path": "skills/writing-plans/SKILL.md",
+        "sha256": "a6c67c1900064347c2a329990dd3c555657c51c3ec53b259a08aa01a2c26139a",
+        "group": "Superpowers"
+      }
+    },
+    {
+      "name": "test-driven-development",
+      "required": false,
+      "missingPrompt": "按变更风险先建立能复现的测试，再执行最小实现和回归。",
+      "source": {
+        "kind": "github",
+        "repository": "obra/superpowers",
+        "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "path": "skills/test-driven-development/SKILL.md",
+        "sha256": "64b03fce4aee5a97a93160cea8111f3ba13a17b7c001db4bd5836d67fd10705d",
+        "group": "Superpowers"
+      }
+    },
+    {
+      "name": "requesting-code-review",
+      "required": false,
+      "missingPrompt": "重要改动交由有权限的审查者复核，并记录修复后的证据。",
+      "source": {
+        "kind": "github",
+        "repository": "obra/superpowers",
+        "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "path": "skills/requesting-code-review/SKILL.md",
+        "sha256": "2180e14a448e9410bec88e6646a2d1f0ce7fdd58de27388c1e052e929679d2bc",
+        "group": "Superpowers"
+      }
+    },
+    {
+      "name": "verification-before-completion",
+      "required": false,
+      "missingPrompt": "提交完成声明前重新执行受影响验证并核对日志和实际结果。",
+      "source": {
+        "kind": "github",
+        "repository": "obra/superpowers",
+        "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "path": "skills/verification-before-completion/SKILL.md",
+        "sha256": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
+        "group": "Superpowers"
+      }
+    },
+    {
+      "name": "swiftui-pro",
+      "required": false,
+      "missingPrompt": "用到 SwiftUI 时核对 Apple 官方文档，并准备布局、状态、导航和无障碍专项 Skill。",
+      "source": {
+        "kind": "github",
+        "repository": "twostraws/SwiftUI-Agent-Skill",
+        "commit": "f2920b63995263f57b3e198674e89a602efba6d2",
+        "path": "swiftui-pro/SKILL.md",
+        "sha256": "fc62139e262bd364cbbcab9b9f97557cd3fd6d2d4f73c4fab039d562fc324643"
+      }
+    },
+    {
+      "name": "swift-concurrency-pro",
+      "required": false,
+      "missingPrompt": "涉及 actor、Sendable 和任务生命周期时补充 Swift 并发专项检查。",
+      "source": {
+        "kind": "github",
+        "repository": "twostraws/Swift-Concurrency-Agent-Skill",
+        "commit": "bee3f69ba17142da148d3c5406f148ed62592b69",
+        "path": "swift-concurrency-pro/SKILL.md",
+        "sha256": "95d3098b038a38f163259cb7404070f786fed846a5e8b864e6b34fa7600247f9"
+      }
+    },
+    {
+      "name": "swiftdata-pro",
+      "required": false,
+      "missingPrompt": "持久化任务先用官方资料比较 SwiftData 和 Core Data，再按需装配此 Skill。",
+      "source": {
+        "kind": "github",
+        "repository": "twostraws/SwiftData-Agent-Skill",
+        "commit": "8051f177a0076e7fd45bdf4ee687b070ba58fdc6",
+        "path": "swiftdata-pro/SKILL.md",
+        "sha256": "79164f3bc4942b8ca384057cbe951ca7715aecee4970bea38781d91ddb1c442e"
+      }
+    },
+    {
+      "name": "swift-testing-pro",
+      "required": false,
+      "missingPrompt": "涉及 Swift Testing 时核对工程现有测试入口和 Swift 工具链支持。",
+      "source": {
+        "kind": "github",
+        "repository": "twostraws/Swift-Testing-Agent-Skill",
+        "commit": "2d6bba14a3c8bf3694f218b92fffe617c41ae43e",
+        "path": "swift-testing-pro/SKILL.md",
+        "sha256": "ad4f1bff44b5b7fce20b282481e651876efce024d13b16cb969bc433036ac059"
+      }
+    },
+    {
+      "name": "swift-security-expert",
+      "required": false,
+      "missingPrompt": "安全功能须执行专项审查并查 Apple Security 框架文档。",
+      "source": {
+        "kind": "github",
+        "repository": "ivan-magda/swift-security-skill",
+        "commit": "bda2e0ccee6a64d45ec2b93790d0876c90e4eb89",
+        "path": "swift-security-expert/SKILL.md",
+        "sha256": "a915770a1a864c1cfb94987334df63dc7d6904ffba14223a51d78ff3d6037e37"
+      }
+    },
+    {
+      "name": "ios-code-audit",
+      "required": false,
+      "missingPrompt": "交付前需要的独立审计按角色 QA 清单准备并留存复测证据。",
+      "source": {
+        "kind": "github",
+        "repository": "jazzychad/ios-code-audit",
+        "commit": "34edb296a150915f8fcca69f27543af0c231c616",
+        "path": "SKILL.md",
+        "sha256": "3677c2832cc01a80faa1db3306cee1da21ed04bd18dec7afc6aa6504792191e4"
+      }
+    }
+  ],
+  "installScript": "setup/install.json"
+}
