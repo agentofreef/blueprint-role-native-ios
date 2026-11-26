@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "xcode",
+      "label": "Xcode",
+      "kind": "tool",
+      "url": "https://developer.apple.com/xcode/"
+    },
+    {
+      "id": "xcode-coding-intelligence",
+      "label": "Xcode Coding Intelligence / Plan Mode",
+      "kind": "tool",
+      "url": "https://developer.apple.com/documentation/xcode/coding-intelligence"
+    },
+    {
+      "id": "xcode-mcp",
+      "label": "Xcode MCP",
+      "kind": "tool",
+      "url": "https://developer.apple.com/documentation/xcode/giving-external-agents-access-to-xcode"
+    },
+    {
+      "id": "xcodebuild",
+      "label": "xcodebuild",
+      "kind": "tool",
+      "url": "https://developer.apple.com/documentation/xcode/building-your-app-for-release"
+    },
+    {
+      "id": "swift",
+      "label": "Swift",
+      "kind": "tool",
+      "url": "https://developer.apple.com/documentation/swift"
+    },
+    {
+      "id": "swiftpm",
+      "label": "Swift Package Manager",
+      "kind": "tool",
+      "url": "https://docs.swift.org/swiftpm/documentation/packagemanagerdocs/"
+    },
+    {
+      "id": "simulator",
+      "label": "iOS Simulator",
+      "kind": "tool",
+      "url": "https://developer.apple.com/documentation/xcode/running-your-app-in-simulator-or-on-a-device"
+    },
+    {
+      "id": "simctl",
+      "label": "simctl",
+      "kind": "tool",
+      "url": "https://developer.apple.com/documentation/xcode/xcode-command-line-tool-reference"
+    },
+    {
+      "id": "devicectl",
+      "label": "devicectl",
+      "kind": "tool",
+      "url": "https://developer.apple.com/documentation/xcode/xcode-command-line-tool-reference"
+    },
+    {
+      "id": "instruments",
+      "label": "Instruments",
+      "kind": "tool",
+      "url": "https://developer.apple.com/documentation/xcode/instruments"
+    },
+    {
+      "id": "swift-testing",
+      "label": "Swift Testing",
+      "kind": "tool",
+      "url": "https://developer.apple.com/documentation/testing"
+    },
+    {
+      "id": "xctest",
+      "label": "XCTest / XCUITest",
+      "kind": "tool",
+      "url": "https://developer.apple.com/documentation/xctest"
+    }
+  ]
+}
